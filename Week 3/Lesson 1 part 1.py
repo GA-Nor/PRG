@@ -19,11 +19,7 @@ Write pseudocode and draw a flowchart before writing the program.
 #[0][1] = 3.00
 #[1][0] = Sandwich
 #[1][1] = 6.00
-menu = [
-    ["Coffee", 3.00],
-    ["Sandwich", 6.00],
-    ["Cake", 4.00],
-]
+menu = [["Coffee", 3.00],["Sandwich", 6.00],["Cake", 4.00]]
 
 
 """
@@ -71,25 +67,20 @@ item = input(f"Enter order: ")
 quantity = int(input(f"Quantity: "))
 
 #We are checking if the item ordered by the user matches something we have on the menu
-if(item == menu[0][0]): #[0][0] means coffee
-    price = menu[0][1] #[0][1] means 3.00
+for i in menu:
+    if(item == i[0]):
+        price = i[1]
 
-if(item == menu[1][0]):
-    price = menu[1][1]
-    
-if(item == menu[2][0]):
-    price = menu[2][1]
-    
 #calculate order total
 total = quantity * price
 
-
 #if total more than 10, add 10% discount
+discount = total * 0.1
+
 if(total > 10):
-    new_total = total * 0.9
+    new_total = total - discount
 else:
     new_total = total
 
-
 #print the result to the user
-print(f"you ordered {quantity} of {item}, total price is {new_total}")
+print(f"you ordered {quantity} of {item}, total price is {new_total}, \nYour discount was {discount}")
