@@ -65,7 +65,31 @@ if total more than 10, add 10% discount
 print the result to the user
     print(you ordered {quantity} of {item}, total price is {new_total})
 
-
-
-
 """
+
+item = input(f"Enter order: ")
+quantity = int(input(f"Quantity: "))
+
+#We are checking if the item ordered by the user matches something we have on the menu
+if(item == menu[0][0]): #[0][0] means coffee
+    price = menu[0][1] #[0][1] means 3.00
+
+if(item == menu[1][0]):
+    price = menu[1][1]
+    
+if(item == menu[2][0]):
+    price = menu[2][1]
+    
+#calculate order total
+total = quantity * price
+
+
+#if total more than 10, add 10% discount
+if(total > 10):
+    new_total = total * 0.9
+else:
+    new_total = total
+
+
+#print the result to the user
+print(f"you ordered {quantity} of {item}, total price is {new_total}")
