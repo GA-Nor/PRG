@@ -7,7 +7,7 @@ Ask the user to input 3 words
 Call the function, passing the input
 
 Example:
-Input: hello world today
+Input: hello,world,today
 
 Output:
 hello
