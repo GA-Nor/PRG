@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced Python Check</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <h1>Advanced Python Check</h1>
+      <p class="lead">
+        New questions built on the <strong>advanced</strong> practice tasks: string formatting,
+        lists, tuples, dictionaries, sets, loops, functions and files. Every snippet has
+        missing code, so you can't just run it. You have to understand it well enough to finish it.
+      </p>
+      <ul class="rules">
+        <li><strong>Drag the words:</strong> each question has a word bank of 5 words. Drag the right ones into the gaps so the program prints the output shown. You can also click a word to drop it into the next empty gap. Click a filled gap to send its word back. When every gap is filled, press <em>Check answer</em>.</li>
+        <li><strong>Multiple choice:</strong> pick the line of code that belongs in the <span class="dot">?</span> gap.</li>
+        <li>In the output boxes, <span class="dot">·</span> stands for one space.</li>
+        <li>Each question is marked as soon as you answer it, and then it's locked. Your total score appears when every question is done.</li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="progress-bar" id="progressBar">
+    <div class="wrap progress-inner">
+      <span id="progressText">0 / 0 answered</span>
+      <div class="track"><div class="fill" id="progressFill"></div></div>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <section id="results" class="results" hidden></section>
+    <form id="quiz" autocomplete="off"></form>
+    <div class="actions">
+      <button type="button" id="submitBtn" class="btn primary">Submit test</button>
+      <button type="button" id="resetBtn" class="btn">Start over</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
