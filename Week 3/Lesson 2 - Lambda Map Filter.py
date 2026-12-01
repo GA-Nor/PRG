@@ -33,12 +33,13 @@ if x = 5:
 
 # Instead of the following function: 
 def square_number(number):
-    result = number * number
-    return result
+    return number * number
 
 # We can use a lambda function that squares one number
 square  =  lambda number: number * number
-print("Square of 4:", square(4))
+print("Square of 4 using lambda:", square(4))
+print("Square of 4 using function: ", square_number(4))
+
 
 # lambda - creates the function
 # number: - the input parameter, : separates the input parameter from the calculation
@@ -49,12 +50,11 @@ print("Square of 4:", square(4))
 
 # We can also pass multiple variables, so instead of:
 def add_numbers(a,b,c):
-    result = a+b+c
-    return result
+    return a+b+c
 
 # We can create a lambda function that calculates this, and store it in a variable
 add = lambda a,b,c: a+b+c
-print("Adding 4,5,6 = ", add(4,5,6))
+print("Adding 4,5,6 using lambda = ", add(4,5,6))
 
 # We can also make decisions:
 largest_number = lambda a,b: a if a >= b else b
@@ -71,11 +71,10 @@ def largestNumber(a,b):
 
 
 
-"""
--------- Map ---------
-When you want to apply a function (regular or lambda (inline)) to a list
-Doing *something* to all the items in the list
-"""
+
+#-------- Map ---------
+#When you want to apply a function (regular or lambda (inline)) to a list
+#Doing *something* to all the items in the list
 
 numbers = [1, 2, 3, 4, 5, 6]
 
@@ -96,16 +95,23 @@ squares = list(map(square_n, numbers))
 #Important, we call the function by name, without ()!
 print("Function and Map to square numbers: ", squares)
 
+#Alternative, exactly the same as the above:
+new_list = []
+
+for n in numbers:
+    r = n*n
+    new_list.append(r)
 
 
 
 
 
 
-"""
-------- Filter ------
-Only keep items in a list that match the expression (True or False)
-"""
+
+
+#------- Filter ------
+#Only keep items in a list that match the expression (True or False)
+
 numbers = [1, 2, 3, 4, 5, 6]
 
 # filter: keep only numbers divisible by 2
@@ -118,7 +124,6 @@ print("Even numbers only, using Filter and Lambda:", even_numbers)
 
 # We could also instead do this:
 even_numbers = []
-
 for number in numbers:
     if number % 2 == 0:
         even_numbers.append(number)
@@ -132,6 +137,8 @@ def is_even(n):
 #                          function, list
 even_numbers = list(filter(is_even, numbers))
 print("Even numbers using a function:", even_numbers)
+
+
 
 
 """
