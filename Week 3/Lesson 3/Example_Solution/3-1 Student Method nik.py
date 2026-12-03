@@ -30,7 +30,7 @@ class Student:
             print(f"Their scores is: ", self.scores )
  
  
-student1 = Student()
+student1 = Student("Alice", "Smith", "06.06.2010")
 student1.print_info()
 
 

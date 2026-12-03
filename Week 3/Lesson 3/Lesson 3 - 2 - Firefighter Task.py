@@ -11,7 +11,7 @@ PART 1: FIREFIGHTER CLASS
 
 PART 2: FIREHOUSE SCRIPT - This one
 1. Create a script called firehouse.py.
-2. Import Firefighter from the firefighter module.
+2. Import Firefighter from the firefighter module. (from Firefighter import firefighter)
 3. Create at least three different firefighters.
 4. Display each firefighter's name, surname, staff number and age.
 5. Display the total number created using Firefighter.count.
