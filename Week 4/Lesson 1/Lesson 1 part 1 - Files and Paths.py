@@ -19,6 +19,7 @@ open(file, "a") # append to file, if the file doesnt exist, it will be created
 
 
 What we are doing:
+- Get script folder, lesson folder and data folder
 - Read a csv from the data folder, storing the data in a Collection
 - Write a report to the output folder
 """
