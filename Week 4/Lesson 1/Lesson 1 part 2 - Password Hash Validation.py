@@ -90,6 +90,7 @@ print(f"Total hashes loaded: {len(hashes_set)}")
 # Read passwords and generate their SHA256 hashes
 print("\n--- Checking passwords against hashes ---")
 
+
 matches = []  # (password, hash) pairs
 
 with open(passwords_file, "r", encoding="utf-8") as file:
