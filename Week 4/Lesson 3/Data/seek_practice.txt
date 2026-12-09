@@ -1,0 +1,9 @@
+The blue team checks the network each morning before the office opens.
+They review the server logs and look for unusual activity.
+One server reports a slow connection, so the blue team investigates.
+The team finds a small error in the system log and records the time.
+Later, another server reports the same error after a routine update.
+The blue team compares both logs and sends a note to the manager.
+By noon, the network is stable and every server responds normally.
+The team keeps the logs for practice and checks the system again tomorrow.
+Each error tells a story, and careful notes help the team solve problems.
