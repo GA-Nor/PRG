@@ -49,16 +49,51 @@ filtered_csv_path = os.path.join(output_folder, "forensic_triage_yes.csv")
 
 def read_csv_file(path):
     # TODO: Return the header list and a list of data-row lists.
+    # Find the file, open it and read it
+    
+    # place the headers in its own list using readline(), which takes the first line, and moves the cursor to start of the next line
+        
+    # Read the contents, into a list
+
     pass
 
-
+yesList = []
+noList = []
 def write_report(path, total_entries, yes_count, no_count, yes_entries):
     # TODO: Write the counts and the "Yes" entries to the report.
+    # yesCount = 0
+    # noCount = 0
+    
+    # take our list of all entries
+    # go through the list, using a loop
+    # for each item in our list:
+        #if the forensicTriage element in the current item == "Yes"
+            # increase count how many entries have forensicTriage=Yes
+            # add it to a yes list
+        #else
+            # increase count how many entries have forensicTriage=No
+            # noList = []
+    
+    
+    # write the report here
+    #number of yes  - length of yesList
+    #number of no - length of noList
+    
+    #print all entries in the yes list
+    #for each item in the yesList:
+        #print the item
+    
+    #Open a new text file
+    # write this data to the text file
+    
     pass
 
 
 def write_csv_file(path, header, rows):
     # TODO: Write the header and rows using join(",").
+    #open a new csv file
+    #write every row to the csv file
+    
     pass
 
 
