@@ -35,11 +35,13 @@ with zipfile.ZipFile(archive_path, "a") as archive:
     #.namelist() returns a list of files in the archive
     for file in archive.namelist():
         print(file)    
+        #The zipfile has a zipinfo object which contains metadata about the zipfile
         info = archive.getinfo(file)
+        # this metadata can then be extracted/printed
         print("File size: ", info.file_size)
         print("Compressed size: ", info.compress_size)
         print("Last modified: ", info.date_time)
-        
+
 
 #Extract all files to "extracted" folder in the "data" folder
 with zipfile.ZipFile(archive_path, "r") as archive:

@@ -51,9 +51,9 @@ with open(output_path, "r+") as file:
         # Go back to the start of "error"
         file.seek(position)
         # Overwrite with "issue"
-        file.write("issue")
+        file.write("This was a mistake")
         # Check the change
         file.seek(position)
-        print("Text at that position now:", file.read(5)) #read the 5 next characters
+        print("Text at that position now:", file.read(30)) #read the 5 next characters
 
 print(f"Practice copy: {output_path}")

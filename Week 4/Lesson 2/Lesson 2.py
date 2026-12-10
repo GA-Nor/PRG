@@ -40,6 +40,7 @@ with open(csv_path, "r", encoding="utf-8") as data_file:
     header = data_file.readline().strip().split(",")
     #header = ["cveID","vendorProject","product","dateAdded","forensicTriage"]
     
+    
     #for ever line, split and strip the string, and assign the correct element to a variable
     for line in data_file:
         row = line.strip().split(",")
