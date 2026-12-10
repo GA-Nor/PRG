@@ -4,12 +4,11 @@ import zipfile
 #We are creating this many files
 numberOfFiles = 4;
 
-
-
 #As before, we are storing the path to the data folder, and the archive file
 lesson_folder = os.path.dirname(os.path.abspath(__file__))
 data_folder = os.path.join(lesson_folder, "Data")
 archive_path = os.path.join(data_folder, "myarchive.zip")
+
 
 #Using a for loop to go through every number for 0, to numberOfFiles (4)
 for i in range(numberOfFiles):
@@ -18,12 +17,18 @@ for i in range(numberOfFiles):
         #Write the file, with some text
         f.write("This is a text file")
 
+
 #Creates an new zip file in the Data folder.
 with zipfile.ZipFile(archive_path, "w") as archive:
     #We write to the new zip file (in this scope, referred to as archive)
     #We use the file path and file name in the write method
+    
     archive.write(os.path.join(data_folder, "file-1.txt"))
-    archive.write(os.path.join(data_folder, "file-2.txt"))
+    #archive.write(os.path.join(data_folder))
+    
+    #Alt.
+    #for f in range(numberOfFiles):
+         #   archive.write(os.path.join(data_folder, f"file-{f}.txt"))
 
 # Opens an existing zip file and appends / adds files to it.
 with zipfile.ZipFile(archive_path, "a") as archive:

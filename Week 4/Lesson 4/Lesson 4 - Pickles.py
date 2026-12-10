@@ -18,6 +18,7 @@ lesson_folder = os.path.dirname(os.path.abspath(__file__))
 output_folder = os.path.join(lesson_folder, "Output")
 pickle_path = os.path.join(output_folder, "students.pkl")
 
+#List of dicts, complex object
 students = [
     {"name": "Ana", "score": 85},
     {"name": "Bo", "score": 92},
@@ -35,7 +36,7 @@ print(f"Saved students to: {pickle_path}")
 with open(pickle_path, "rb") as file:
     loaded_students = pickle.load(file)
 
-print("Loaded students:")
+print("The loaded data is of type: ",type(loaded_students))
 print(loaded_students)
 for student in loaded_students:
     print(f"{student['name']}: {student['score']}")
