@@ -42,7 +42,6 @@ print(f"Response type: {type(response)}")
 #This is what the response looks like in JSON:
 print(response.text)
 
-
 #Convert the response to Python data (JSON to dictionary)
 data = response.json()
 
@@ -50,7 +49,7 @@ data = response.json()
 print(f"\nData type: {type(data)}")
 print(f"Data keys: {data.keys()}")
 print(f"\nFull response:")
-print(json.dumps(data, indent=2))
+print(json.dumps(data))
 
 
 # The data is a dict with the fact and length as keys, and the text / character length as values
@@ -81,14 +80,23 @@ for i in range(5):
 
 print(f"\nTotal facts stored: {len(facts_list)}")
 
+
 # Print all stored facts
 print("\nAll stored facts:")
 # When looping through a dict in a list, use enumerate to get index and value
 # index is our fact number used for display
 # fact_data is each dict in the list
+# [
+#   {"fact": "The Maine Coone is the only native American long haired breed.", "length": 62}
+#   {"fact": "The Maine Coone is the only native American long haired breed.", "length": 62}
+#   {"fact": "The Maine Coone is the only native American long haired breed.", "length": 62}
+# ]
 for index, fact_data in enumerate(facts_list):
     # Print each value of the keys 'fact' and 'length'
     print(f"{index + 1}. {fact_data['fact']}")
     print(f"   Length: {fact_data['length']}")
+    
 
 
+"""
+"""
