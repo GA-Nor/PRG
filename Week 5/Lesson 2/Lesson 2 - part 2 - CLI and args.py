@@ -4,6 +4,7 @@ COMMAND LINE ARGUMENTS:
 - Example: python script.py 192.168.1
 - The script can then use that information
 
+
 HOW IT WORKS:
 - sys.argv is a list of arguments
 - sys.argv[0] = script name
@@ -11,7 +12,7 @@ HOW IT WORKS:
 - sys.argv[2] = second argument
 - etc.
 """
-
+"""
 import sys
 
 # Show command line args
@@ -21,7 +22,7 @@ print(sys.argv)
 
 #script_name = sys.argv[0]  - 'scriptName.py'
 #arg1 = sys.argv[1]         - 'hello'
-#arg2 = sys.argv[2]         - '192.168.1'
+#arg2 = sys.argv[2]         - 'hai'
 
 # To use args, we get them from sys.argv
 import sys
@@ -34,15 +35,18 @@ else:
     arg = sys.argv[1]
     print(f'You provided the following arguments: {arg}')
 
+#> python 'Lesson 2 - part 2 - CLI and args.py' "hello" "hai"
 
 # Check if network arg is given
 if len(sys.argv) < 2:
     print('Usage: python script.py <network>')
     sys.exit(1)
 
-
-network = sys.argv[1]
-print(f'Scanning network: {network}')
+# If we are passing a host, and a list of ports
+#> python 'Lesson 2 - part 2 - CLI and args.py' [localhost] [21,22,23,80]
+host = sys.argv[1]
+print(f'Scanning network: {host}')
+list_of_ports = sys.arg[2]
 
 print("Scanning network: 192.168.1\n")
 
@@ -90,25 +94,24 @@ else:
 
 
 #Named Arguments with --port, --host, etc.
+"""
 
 import argparse
 
+# We can also create a short version of the parameter
 parser = argparse.ArgumentParser(description='Port scanner')
-parser.add_argument('--host', required=True, help='Host to scan')
-parser.add_argument('--port', type=int, default=22, help='Port to check')
+parser.add_argument('-h,--hostess', required=True, help='Host to scan')
+parser.add_argument('-p','-port', type=int, default=22, help='Port to check')
+#parser.add_argument('--port', type=int, default=22, help='Port to check')
+#parser.add_argument('-p', type=int, default=22, required=False, help='Port to check')
+#python 'Lesson 2 - part 2 - CLI and args.py' --port 80 --host "localhost"
 
 args = parser.parse_args()
 
-print(f"Scanning {args.host}:{args.port}")
+
+print(f"Scanning {args.hostess}:{args.port}")
 
 
-print("\nUsage:")
-print("  python script.py --host 192.168.1.1 --port 80")
-print("  python script.py --host localhost --port 443")
-print("  python script.py --host 10.0.0.1  (uses default port 22)\n")
-
-print("Output:")
-print("  Scanning 192.168.1.1:80\n")
 
 #Benefits of named arguments:")
 #  Order doesn't matter

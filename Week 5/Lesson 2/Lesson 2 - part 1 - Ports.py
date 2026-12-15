@@ -25,12 +25,7 @@ import socket
 # Create a socket object
 # AF_INET = Internet Protocol (IPv4)
 # SOCK_STREAM = TCP socket (reliable connection)
-my_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 
-#What does my_socket look like?
-
-#Connect to a socket
-#Check if a port is open (non-blocking)
 sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 
 # Waits max 1 second, for a response
@@ -38,7 +33,7 @@ sock.settimeout(1)
 
 # Returns 0 if port is open, non-zero if failed (port closed)
 #This tries to connect to host on port 80, establishes a connection
-result = sock.connect_ex(('localhost', 80))
+result = sock.connect_ex(('ba.no', 80))
 
 #Closes the connection
 sock.close()
@@ -95,17 +90,36 @@ for port, service in common_ports.items():
 
 
 
+    
+
+
 # Check a port on localhost
-host = "localhost"
-port = 22
 
-sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-sock.settimeout(1)
-result = sock.connect_ex((host, port))
-sock.close()
-if result == 0: 
-    print(f"Port {port} is open")
-else:
-    print(f"Port {port} is closed")
+def sock_check(hosts, port_list):
+    
+    open_ports = []
+    closed_ports = []
+    
+    sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+    sock.settimeout(1)
+    
+    for h in hosts:
+        for p in port_list:
+            result = sock.connect_ex((h, p))
+            sock.close()
+            if result == 0: 
+                print(f"Port {p} is open on host {h}")
+                open_ports.append(p)
+            else:
+                print(f"Port {p} is closed on host {h}")
+                closed_ports.append(p)
+    
+    return open_ports,closed_ports
 
+
+host = ["localhost"]
+ports = [21,22,23,80,8080,443]
+o,c = sock_check(host,ports) 
+print(o)
+print(c)
 
