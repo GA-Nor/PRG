@@ -1,5 +1,4 @@
 """
-Time Limit - 20 min
 
 Write a program that passes a list of numbers through three functions. Each
 function must pass its result to the next function.
