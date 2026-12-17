@@ -1,12 +1,16 @@
 """
 MoistMath
 
-Create a class named MoistMath. Its constructor should take the room's length,
-width, and height in metres, the number of occupants, and the air exchange
-rate.
+Create a class named MoistMath. 
+  Its constructor should take: 
+    the room's length, 
+    width in metres 
+    height in metres, 
+    the number of occupants,
+    the air exchange rate
 
-Add a method that calculates the room's absolute humidity after one hour, in
-g/m³.
+Add a method that calculates the room's absolute humidity after one hour, in g/m³.
+
 
 Use this simplified model:
 - The starting and incoming air humidity is 10 g/m³.
@@ -19,3 +23,5 @@ starting humidity + (occupants * an occupants output / room volume) * (1 - air_e
 
 YOUR CODE
 """
+
+
