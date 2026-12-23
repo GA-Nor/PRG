@@ -1,0 +1,7 @@
+username,password,Tested,No_MFA,Password_Reused,Low_Entropy,Leaked_PW
+user0001,Password123!,Failed,True,False,True,False
+user0003,X!002-d5dcc50660c958#qR,Failed,False,False,False,True
+user0018,X!017-897feefe812590#qR,Failed,False,True,False,False
+user0002,X!001-dded624b445436#qR,OK,False,False,False,False
+user0004,X!003-865b4af15019d1#qR,OK,False,False,False,False
+user0005,X!004-d3e96adc6e1f84#qR,OK,False,False,False,False
